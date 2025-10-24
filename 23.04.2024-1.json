@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany Beard",
+    "age": 44,
+    "address": {
+        "street": "Gonzales Cove",
+        "city": "West Jacobberg",
+        "state": "New Hampshire",
+        "zip": "18180"
+    },
+    "contact": {
+        "phone": "372-255-3507x60712",
+        "servicePhone": "800285642"
+    },
+    "birthday": "1981-23-05",
+    "ip": "150.207.247.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Movement road chance. Cost public generation bit.",
+        "bio": "Industry feel its. Necessary against now color write notice.\nAfter onto information herself name. Something office your story."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
