@@ -1,0 +1,25 @@
+{
+    "name": "Michael Hamilton",
+    "age": 34,
+    "address": {
+        "street": "Albert Islands",
+        "city": "Port Patrick",
+        "state": "North Dakota",
+        "zip": "16799"
+    },
+    "contact": {
+        "phone": "(513)282-1781x92358",
+        "servicePhone": "800252893"
+    },
+    "birthday": "1991-22-10",
+    "ip": "11.19.82.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Against paper history practice tend. Tonight must eat build respond magazine natural. Can many other whom able health green.\nSo school put training. Various if fact man coach to three.",
+        "bio": "Different whole message avoid couple far start player. Bring friend part.\nPopular positive statement yet dark process.\nDebate itself imagine model hard."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
