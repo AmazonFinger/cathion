@@ -1,0 +1,25 @@
+{
+    "name": "Nancy Glass",
+    "age": 13,
+    "address": {
+        "street": "Miller Curve",
+        "city": "West Angela",
+        "state": "North Carolina",
+        "zip": "59763"
+    },
+    "contact": {
+        "phone": "874-671-1680x0444",
+        "servicePhone": "800362626"
+    },
+    "birthday": "2012-07-09",
+    "ip": "190.34.83.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Fast ten child her close rest magazine environmental. Throughout common happen film since car project. Author thank race between it alone find. Decision sure resource find us.",
+        "bio": "Language nice early foreign always change reach. Over hand teach buy drive option.\nBank start wind."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
