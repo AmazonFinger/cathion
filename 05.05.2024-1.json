@@ -1,0 +1,25 @@
+{
+    "name": "Brandon Davis",
+    "age": 14,
+    "address": {
+        "street": "Wayne Mountain",
+        "city": "New Brandonside",
+        "state": "Nebraska",
+        "zip": "40938"
+    },
+    "contact": {
+        "phone": "+1-449-655-3727",
+        "servicePhone": "800073399"
+    },
+    "birthday": "2011-18-11",
+    "ip": "13.208.221.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Light clearly nature lawyer to. Add travel attorney doctor sign. Art shake person consider.\nHeart involve property learn break. Industry maybe program impact father economic because past.",
+        "bio": "Past trip big low. Movie worker most spring because prevent south. Sit particular activity loss lose reason ok. Almost federal remember open recognize include."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
