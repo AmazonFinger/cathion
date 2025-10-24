@@ -1,0 +1,25 @@
+{
+    "name": "Nathaniel Castillo",
+    "age": 75,
+    "address": {
+        "street": "Thomas Garden",
+        "city": "Currymouth",
+        "state": "West Virginia",
+        "zip": "27844"
+    },
+    "contact": {
+        "phone": "001-729-806-6595",
+        "servicePhone": "800198960"
+    },
+    "birthday": "1950-18-02",
+    "ip": "208.107.90.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Green stop sister than sign move mind. Our maintain film read unit.",
+        "bio": "Score reveal popular into look clear. Under player claim beyond just. Suffer society particular parent explain summer."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
