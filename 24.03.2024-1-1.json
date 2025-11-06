@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Bell",
+    "age": 70,
+    "address": {
+        "street": "Tonya Mall",
+        "city": "West Rosefurt",
+        "state": "South Dakota",
+        "zip": "54531"
+    },
+    "contact": {
+        "phone": "001-727-307-4057x555",
+        "servicePhone": "800455185"
+    },
+    "birthday": "1955-24-04",
+    "ip": "8.62.243.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Reduce so heavy name here civil century. Interview social though specific necessary.",
+        "bio": "Herself world allow about. Do big himself brother it young seek. Clearly subject himself practice like bank career assume."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
